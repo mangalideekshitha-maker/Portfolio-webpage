@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced CSS Animations</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+</head>
+<style>
+    body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to left, #667eea, #764ba2);
+    text-align: center;    }
+    .main{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 40px;
+    }
+    h1{
+        transition:all 0.3s ease;
+    }
+    h1:hover{
+        transform:trsanslateY(-5px);
+        color:rgb(142, 232, 238);
+        box-shadow:5px 5px 15px red;
+
+    }
+    
+     
+    .card{
+        width: 260px;
+        background: linear-gradient(to right, yellow, #01651c);
+        border-radius: 25px;
+        padding: 20px;
+        border: 5px solid skyblue;
+        transition:all 0.5s ease-in;
+
+        
+    }
+    button{
+        background-color:skyblue;
+        color:white;
+        font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        font-weight:bold;
+        border-radius:15px;
+        padding:10px;
+        transition:all 0.3s ease;
+
+    }
+    .slide-card{
+        animation:slideIn 2s ease infinite;
+    }
+    .bounce-card{
+        animation:bounce 2s ease infinite;
+    }
+    .rotate-card{
+        animation:rotate 5s ease-out infinite;
+    }
+    .pulse-card{
+        animation:pulse 3s ease-in-out infinite;
+    }
+    .loader{
+        height:50px;
+        width:50px;
+        border:5px solid black;
+        border-radius:50%;
+        margin:auto;/*margin-right:auto; means it goes to left not right*/ 
+        border-top:5px solid transparent;
+        animation:load 1s ease infinite;
+    }
+    @keyframes load{
+        from{
+            transform:rotate(0deg);
+        }
+        to{
+            transform:rotate(360deg);
+            }
+    }
+    @keyframes pulse{
+        0%{
+            transform:scale(1);
+            opacity:1;
+        }
+        50%{
+            transform:scale(1.2);
+            opacity:0.7;
+        }
+        100%{
+            transform:scale(1);
+            opacity:1;
+        }
+
+    }
+    @keyframes rotate{
+        from{
+            transform:rotate(0deg);
+        }
+        to{
+            transform:rotate(360deg);
+        }
+    }
+    @keyframes bounce{
+        0%{
+            transform:translateY(0);
+        }
+        100%{
+            transform:translateY(-20px);
+        }
+    }
+    @keyframes slideIn{
+        from{
+            transform:translateX(-100%);
+        }
+        to{
+            transform:translateX(0);
+        }
+    }
+    button:hover{
+        background-color:purple;
+        color:white;
+    }
+    .card:hover{
+        transform:translate(5px,-5px);
+        color:black;
+        box-shadow:5px 5px 15px rgb(230, 92, 232);
+    }
+     
+
+</style>
+<body>
+<h1>
+    Animation Examples
+</h1>
+<div class="main">
+    <div class = "card slide-card">
+        <h2>slide card</h2>
+        <button>Click Me</button>
+    </div>
+    <div class = "card bounce-card">
+        <h2>bounce card</h2>
+        <button>Click Me</button>
+    </div>
+    <div class = "card rotate-card">
+        <h2>rotate card</h2>
+        <button>Click Me</button>
+    </div>
+    <div class = "card pulse-card">
+        <h2>pulse card</h2>
+        <button>Click Me</button>
+    </div>
+    <div class = "card">
+        <div class="loader"></div>
+        <h2>loader card</h2>
+        <button>Click Me</button>
+    </div>
+    
+</div>
+</body>
+</html>

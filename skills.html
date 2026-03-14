@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Skills | Portfolio</title>
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg,#eef2f3,#d9e4f5);
+}
+
+/* NAVBAR */
+nav {
+  background: #80d5e6;
+  padding: 18px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  margin: 20px;
+  font-size: 18px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #0077b6;
+}
+
+/* PAGE TITLE */
+.title {
+  text-align: center;
+  margin: 60px 0 40px;
+  font-size: 40px;
+  color: #333;
+  letter-spacing: 1px;
+}
+
+/* SKILLS CONTAINER */
+.container {
+  width: 85%;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  padding-bottom: 60px;
+}
+
+/* GLASS CARD */
+.card {
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 30px 25px;
+  width: 280px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+  transition: 0.4s ease;
+  text-align: left;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 25px 40px rgba(0,0,0,0.15);
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 28px;
+  color: #0077b6;
+  text-align: center;
+}
+
+.card ul {
+  margin-top: 12px;
+  padding-left: 20px;
+}
+
+.card ul li {
+  margin: 6px 0;
+  font-size: 16px;
+  color: #333;
+  line-height: 1.5;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .container {
+    width: 95%;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="education.html">Education</a>
+<a href="skills.html">Skills</a>
+<a href="projects.html">Projects</a>
+<a href="certificates.html">Certificates</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<h1 class="title">My Skills & Works</h1>
+
+
+<div class="container">
+  <!-- HTML -->
+  <div class="card">
+    <h2>HTML</h2>
+    <ul>
+      <li>Created multi-page portfolio website.</li>
+      <li>Structured forms, tables, and sections for responsive design.</li>
+      <li>Implemented semantic HTML tags for accessibility.</li>
+    </ul>
+    <p style="text-align:center; margin-top:10px;">
+      <a href="Html.html" style="color:#0077b6; text-decoration:none;">View Work Done</a>
+    </p>
+  </div>
+  
+  <!-- CSS -->
+  <div class="card">
+    <h2>CSS</h2>
+    <ul>
+      <li>Styled portfolio website with modern colors and layouts.</li>
+      <li>Used Flexbox and Grid to make responsive designs.</li>
+      <li>Added animations and hover effects for cards and buttons.</li>
+    </ul>
+    <p style="text-align:center; margin-top:10px;">
+      <a href="css.html" style="color:#0077b6; text-decoration:none;">View Work Done</a>
+    </p>
+  </div>
+  
+  <!-- JavaScript -->
+  <div class="card">
+    <h2>JavaScript</h2>
+    <ul>
+      <li>Learning basics: variables, loops, functions.</li>
+      <li>Implemented small interactive elements on portfolio website.</li>
+      <li>Used event listeners to handle user actions (click, submit, hover).</li>
+    </ul>
+    <p style="text-align:center; margin-top:10px;">
+      <a href="js.html" style="color:#0077b6; text-decoration:none;">View Work Done</a>
+    </p>
+  </div>
+
+<!-- Java -->
+<div class="card">
+  <h2>Java</h2>
+  <ul>
+    <li>Built console-based applications like calculator and student management system.</li>
+    <li>Implemented OOP concepts: classes, objects, inheritance, polymorphism.</li>
+  </ul>
+  <p style="text-align:center; margin-top:10px;">
+    
+  </p>
+</div>
+
+
+<!-- Data Structures -->
+<div class="card">
+  <h2>Data Structures</h2>
+  <ul>
+    <li>Learning basics: arrays, linked lists, stacks, queues, and trees.</li>
+    <li>Practiced implementing simple algorithms and operations in Java/Python.</li>
+  </ul>
+  <p style="text-align:center; margin-top:10px;">
+    
+  </p>
+</div> 
+
+</div>
+
+</body>
+</html> 

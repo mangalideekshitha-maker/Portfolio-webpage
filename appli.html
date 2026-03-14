@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+        <titile>application Form</titile>
+        
+ </head>
+ <style> 
+    form{
+    margin:auto;
+    width:600px;
+    background-color:rgb(147, 186, 216);
+    padding:25px;
+    border-radius:25px;
+    box-shadow:0 10px 25px grey;
+}
+h2{
+    text-align:center;
+    color:black;
+}
+body{
+    font-family:Roboto;
+    background-color:hsl(191, 46%, 84%);
+}
+input,select,textarea{
+    width:100%;
+    padding:8px;
+    margin:5px;
+
+}
+label{
+    font-weight: bold;
+
+}
+button{
+    padding:10px;
+    margin:10px;
+    background:#003366;
+    border-radius:30px;
+    color:white;
+    width:150px;
+    font-size:20px;
+}
+button:hover{
+    background:#127be3;
+}
+ </style>
+ <body>
+    <form>
+    <h2>Student Admission form</h2>
+    <fieldset>
+        <legend>Personal Details</legend>
+        <label> Full Name</label>
+        <br><input type="text" autofocus placeholder="Enter full name"required><br>
+        <br><label>Email</label>
+        <br><input type="email" placeholder="Enter Email"required><br>
+        <br><label>Password</label>
+        <br><input type="password"required><br>
+        <br><label>Mobile Number</label>
+        <br><input type="tel"pattern="(0-9)(10)"placeholder="Enter 10 digit number"required> <br>
+        <br><label>Date of Birth</label>
+        <br><input type="date"><br>
+        <br><label>Age</label>
+        <br><input type="number" min="17"max="60"><br>
+     </fieldset>
+
+    <fieldset>
+        <legend>Academic details</legend>
+        <label>course</label>
+        <select required>
+        <option value="">select</option>
+        <option> MBA</option>
+        <option> BBA</option>
+        <option>B.tech</option>
+        </select>
+        <br>
+        <br><label>Branch</label>
+        <br><input type="text"list="Branches">
+        <datalist id="Branches">
+            <option>AI&DS</option>
+            <option>CSE</option>
+            <option>ECE</option>
+            <Option>Arts & Science</Option>
+        </datalist>
+        <br>
+        <br><label>Percentage</label>
+        <br><input type="range" min="40" max="99">
+    </fieldset>
+    <fieldset>
+    <br><legend>Preferences</legend>
+    <br><label>Gender</label>
+    <input type="radio"name="Gender">Female
+    <input type="radio"name ="Gender">Male<br>
+    <br><label>Languages known</label>
+    <input type="checkbox"> Telugu
+    <input type="checkbox">English
+    <input type="checkbox">Hindi<br>
+    <br><label>Upload Photo</label>
+    <input type="file"><br>
+    <br><label>comments</label>
+    <textarea rows="5"></textarea>
+    </fieldset>
+    <button>submit</button>
+    <button>cancel</button>
+    </form>
+
+    
+ </body>
+</html>

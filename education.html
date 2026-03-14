@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Education | Portfolio</title>
+<style>
+/* GENERAL STYLES */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg,#eef2f3,#d9e4f5);
+}
+
+/* NAVBAR (same as Home page) */
+nav {
+  background: #80d5e6;
+  padding: 18px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  margin: 20px;
+  font-size: 18px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #0077b6;
+}
+
+/* SECTION TITLE */
+.title {
+  text-align: center;
+  margin: 60px 0 40px;
+  font-size: 40px;
+  color: #333;
+  letter-spacing: 1px;
+}
+
+/* EDUCATION CONTAINER */
+.container {
+  width: 85%;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding-bottom: 60px;
+}
+
+/* GLASS CARD */
+.card {
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+  transition: 0.4s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 25px 40px rgba(0,0,0,0.15);
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 28px;
+  color: #0077b6;
+}
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+.info div {
+  margin: 8px 0;
+  font-size: 17px;
+  color: #333;
+}
+
+.mark {
+  font-weight: bold;
+  font-size: 22px;
+  color: #111;
+}
+
+.description {
+  margin-top: 15px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .container {
+    width: 95%;
+  }
+  .info {
+    flex-direction: column;
+    gap: 5px;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR (same as Home page) -->
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="education.html">Education</a>
+<a href="skills.html">Skills</a>
+<a href="projects.html">Projects</a>
+<a href="certificates.html">Certificates</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<h1 class="title">My Education</h1>
+
+<div class="container">
+
+<!-- 10th -->
+<div class="card">
+<h2>10th Standard </h2>
+<div class="info">
+<div><strong>School:</strong> Sujatha Public School </div>
+<div><strong>Board:</strong> ICSE</div>
+<div><strong>Year:</strong> 2023</div>
+<div class="mark">90%</div>
+</div>
+<p class="description">
+Built strong academic foundation and actively participated in science exhibitions and cultural events.
+</p>
+</div>
+
+<!-- INTER -->
+<div class="card">
+<h2>Intermediate (MPC)</h2>
+<div class="info">
+<div><strong>College:</strong> NTR Junior College</div>
+<div><strong>Stream:</strong> MPC</div>
+<div><strong>Year:</strong> 2025</div>
+<div class="mark">93%</div>
+</div>
+<p class="description">
+Developed strong focus on Mathematics and Physics.
+</p>
+</div>
+
+<!-- B.Tech - AI & DS -->
+<div class="card">
+<h2>B.Tech - Artificial Intelligence & Data Science</h2>
+<div class="info">
+  <div><strong>College:</strong> KL University</div>
+  <div><strong>Duration:</strong> 2025 – Present</div>
+  <div><strong>CGPA:</strong> 9.55 / 10</div>
+</div>
+<p class="description">
+Currently pursuing B.Tech in Artificial Intelligence & Data Science.  
+
+</p>
+</div>
+
+</div>
+</body>
+</html>

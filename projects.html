@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Projects | Portfolio</title>
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg,#eef2f3,#d9e4f5);
+}
+
+/* NAVBAR (same as Skills page) */
+nav {
+  background: #80d5e6;
+  padding: 18px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  margin: 20px;
+  font-size: 18px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #0077b6;
+}
+
+/* SECTION TITLE */
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.section h1 {
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: #333;
+  letter-spacing: 1px;
+}
+
+/* PROJECT CARDS */
+.card {
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(12px);
+  padding: 25px 30px;
+  margin: 20px auto;
+  width: 60%;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: left;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.card h3 {
+  color: #0077b6;
+  margin-bottom: 15px;
+}
+
+.card p {
+  color: #333;
+  line-height: 1.5;
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="education.html">Education</a>
+<a href="skills.html">Skills</a>
+<a href="projects.html">Projects</a>
+<a href="certificates.html">Certificates</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<!-- PROJECTS SECTION -->
+<div class="section">
+<h1>My Projects</h1>
+
+<div class="card" id="c">
+<h3>Student Portfolio Website</h3>
+<p>Personal portfolio using pure HTML & CSS.</p>
+<a href="index.html"target="_blank" class="visit-btn">
+    Visit Portfolio
+  </a>
+</div>
+
+
+</div>
+
+</body>
+</html>
